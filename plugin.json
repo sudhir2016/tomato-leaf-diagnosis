@@ -1,0 +1,19 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "tomato-leaf-diagnosis",
+  "displayName": "Tomato Leaf Disease Diagnosis",
+  "version": "1.0.0",
+  "description": "Classify tomato leaf images as healthy or one of 7 plant diseases with blight risk scores via the Tomato Leaf Disease Diagnosis MCP server.",
+  "author": {
+    "name": "sudhir2016",
+    "url": "https://github.com/sudhir2016"
+  },
+  "homepage": "https://huggingface.co/spaces/sudhir2016/mcp-test",
+  "repository": "https://github.com/sudhir2016/tomato-leaf-diagnosis",
+  "logo": "assets/logo.svg",
+  "license": "MIT",
+  "suggestedPrompts": [
+    "Diagnose a tomato leaf image from a URL and explain its blight risk",
+    "Upload and diagnose a local tomato leaf photo for plant diseases"
+  ]
+}
