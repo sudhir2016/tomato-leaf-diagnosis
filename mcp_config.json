@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "api": {
+      "url": "https://sudhir2016-mcp-test.hf.space/gradio_api/mcp/"
+    }
+  }
+}
